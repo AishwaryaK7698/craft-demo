@@ -1,0 +1,14 @@
+{% extends '_layout.twig' %}
+
+{% block title %}{{ entry.title }} | Open Science Outreach{% endblock %}
+
+{% block content %}
+    <h1>{{ entry.title }}</h1>
+    <p>{{ entry.summary }}</p>
+    <time datetime="{{ entry.eventDate|date('Y-m-d') }}">{{ entry.eventDate|date('j F Y') }}</time>
+
+    {% set image = entry.image.one() %}
+    {% if image %}
+        <img src="{{ image.url }}" alt="{{ image.alt }}" width="600">
+    {% endif %}
+{% endblock %}

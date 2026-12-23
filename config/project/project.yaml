@@ -1,0 +1,36 @@
+dateModified: 1797916351
+email:
+  fromEmail: aishukatel@gmail.com
+  fromName: 'Craft Demo'
+  transportType: craft\mail\transportadapters\Sendmail
+fs:
+  uploads:
+    hasUrls: true
+    name: Uploads
+    settings:
+      path: '@webroot/uploads'
+    type: craft\fs\Local
+    url: '@web/uploads'
+meta:
+  __names__:
+    3f7f5fc7-ab95-4466-9a8c-585d1b529dc6: Projects # Projects
+    36d6b05a-454d-4c0f-a987-0a63f615347b: Image # Image
+    82aa20aa-dbea-41e6-a7ee-2454f438066e: Summary # Summary
+    083d6e1e-0361-4591-868e-2a00e5464352: 'Craft Demo' # Craft Demo
+    398979ef-0476-4b5a-b504-6fbe83a382b6: 'Event Date' # Event Date
+    49980251-e743-485c-8594-8ff1a92e4d38: Event # Event
+    bd84cea8-ade7-423b-bb72-72b2a799d48c: 'Teachers collaborating around a table in a green gardenImages' # Teachers collaborating around a table in a green gardenImages
+    c74f6b37-2831-4813-8460-0ebdf477d0b2: 'Craft Demo' # Craft Demo
+system:
+  edition: solo
+  live: true
+  name: 'Craft Demo'
+  schemaVersion: 5.12.0.2
+  timeZone: America/Los_Angeles
+users:
+  allowPublicRegistration: false
+  defaultGroup: null
+  photoSubpath: null
+  photoVolumeUid: null
+  require2fa: false
+  requireEmailVerification: true

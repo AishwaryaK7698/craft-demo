@@ -1,0 +1,21 @@
+{% extends '_layout.twig' %}
+
+{% block title %}Events | Open Science Outreach{% endblock %}
+
+{% block content %}
+    <h1>Events</h1>
+
+    {% for event in craft.entries.section('events').all() %}
+        {% set image = event.image.one() %}
+        <article class="card">
+            {% if image %}
+                <img src="{{ image.url }}" alt="{{ image.alt }}" width="600" height="400" loading="lazy">
+            {% endif %}
+            <div class="card-body">
+                <time datetime="{{ event.eventDate|date('Y-m-d') }}">{{ event.eventDate|date('j F Y') }}</time>
+                <h2><a href="{{ event.url }}">{{ event.title }}</a></h2>
+                <p>{{ event.summary }}</p>
+            </div>
+        </article>
+    {% endfor %}
+{% endblock %}

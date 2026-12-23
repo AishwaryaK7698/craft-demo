@@ -1,0 +1,8 @@
+baseUrl: $PRIMARY_SITE_URL
+handle: default
+hasUrls: true
+language: en
+name: 'Craft Demo'
+primary: true
+siteGroup: 083d6e1e-0361-4591-868e-2a00e5464352 # Craft Demo
+sortOrder: 1

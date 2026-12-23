@@ -1,0 +1,22 @@
+defaultPlacement: end
+enableVersioning: true
+entryTypes:
+  -
+    uid: 49980251-e743-485c-8594-8ff1a92e4d38 # Event
+handle: Events
+maxAuthors: 1
+minAuthors: 1
+name: Projects
+previewTargets:
+  -
+    label: 'Primary entry page'
+    refresh: '1'
+    urlFormat: '{url}'
+propagationMethod: all
+siteSettings:
+  c74f6b37-2831-4813-8460-0ebdf477d0b2: # Craft Demo
+    enabledByDefault: true
+    hasUrls: true
+    template: events/_entry.twig
+    uriFormat: 'events/{slug}'
+type: channel

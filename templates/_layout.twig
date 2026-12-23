@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Open Science Outreach{% endblock %}</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>    
+    <header>
+        <nav aria-label="Main">
+            <a href="/">Home</a>
+            <a href="/events">Events</a>
+        </nav>
+    </header>
+    <main id="main">
+        {% block content %}{% endblock %}
+    </main>
+    <footer>
+        <p>Demo site built with Craft CMS</p>
+    </footer>
+</body>
+</html>
