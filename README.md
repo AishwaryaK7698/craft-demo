@@ -9,7 +9,7 @@ A small demo site for a fictional science outreach non-profit, built with Craft 
 - Alt text on every image
 
 ## Accessibility
-- Lighthouse accessibility score: 94, with no failed audits
+- Lighthouse accessibility score: 100, with no failed audits
 - Keyboard checks done by hand: visible focus, logical tab order, working skip link
 
 ## Run it locally
